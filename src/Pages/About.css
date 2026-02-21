@@ -1,0 +1,136 @@
+/* === Section Container === */
+#about {
+  background: linear-gradient(135deg, #2c2c4f, #000000);
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 50px;
+  padding: 120px 40px 80px;
+  box-sizing: border-box;
+  color: white;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* === Shared Box Style === */
+.left-box,
+.right-box {
+  flex: 1;
+  max-width: 550px;
+  width: 100%;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+  margin-top: -20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  box-shadow:
+    0 0 20px rgba(0, 255, 255, 0.1),
+    inset 0 0 10px rgba(0, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  animation: slideUp 1s ease forwards;
+}
+
+/* === Hover Effects === */
+.left-box:hover,
+.right-box:hover {
+  transform: scale(1.03);
+  box-shadow:
+    0 0 25px rgba(0, 255, 255, 0.5),
+    0 0 45px rgba(0, 255, 255, 0.2),
+    inset 0 0 10px rgba(0, 255, 255, 0.2);
+}
+
+/* === Left Box Content === */
+.left-box h1 {
+  font-size: 3.5em;
+  text-decoration: underline;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.left-box p {
+  font-size: 1.3em;
+  line-height: 1.7;
+  font-weight: 300;
+}
+
+/* === Right Box: Image Row === */
+.image-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.image-row img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.15);
+}
+
+.image-row img:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+}
+
+/* === Animations === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  #about {
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 20px;
+  }
+
+  .left-box,
+  .right-box {
+    width: 100%;
+    max-width: 90%;
+  }
+
+  .image-row img {
+    width: 80%;
+    height: auto;
+  }
+
+  .left-box h1 {
+    font-size: 2.5em;
+  }
+
+  .left-box p {
+    font-size: 1.1em;
+  }
+}

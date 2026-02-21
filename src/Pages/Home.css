@@ -1,0 +1,162 @@
+/* ---------------- Home Container ---------------- */
+.home-container {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.7),
+      rgba(0, 0, 0, 0.85)
+    ),
+    url('../assets/tulaground.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  width: 100%;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  animation: fadeIn 1.2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  padding-top: 80px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* ---------------- Hero Content ---------------- */
+.hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  animation: slideIn 1s ease forwards;
+}
+
+/* ---------------- Main Heading ---------------- */
+.hero-content h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #e3e2db;
+  text-shadow:
+    0 0 8px #535146,
+    0 0 16px #818075,
+    0 0 24px #95917a;
+  animation: glowPulse 3s ease-in-out infinite alternate;
+}
+
+/* ---------------- Glassmorphic Content Box ---------------- */
+.content-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 40px 60px;
+  border-radius: 20px;
+  max-width: 850px;
+  box-shadow:
+    0 4px 20px rgba(0, 0, 0, 0.3),
+    0 0 20px rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.content-box:hover {
+  transform: scale(1.02);
+  box-shadow:
+    0 6px 25px rgba(0, 0, 0, 0.4),
+    0 0 25px rgba(255, 255, 255, 0.08);
+}
+
+/* ---------------- Subheading ---------------- */
+.content-box h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+  font-weight: 600;
+  text-shadow:
+    0 0 6px rgba(255, 255, 255, 0.7),
+    0 0 10px rgba(255, 255, 255, 0.6);
+}
+
+/* ---------------- Paragraph ---------------- */
+.content-box p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin: 6px 0;
+  color: #f1f1f1;
+  text-shadow:
+    0 0 4px rgba(255, 255, 255, 0.2),
+    0 0 6px rgba(255, 255, 255, 0.1);
+}
+
+/* ---------------- Animations ---------------- */
+@keyframes glowPulse {
+  0% {
+    text-shadow:
+      0 0 5px #2b2a27,
+      0 0 10px #535146,
+      0 0 15px #6e6c63,
+      0 0 20px #818075;
+  }
+
+  50% {
+    text-shadow:
+      0 0 10px #535146,
+      0 0 20px #6e6c63,
+      0 0 30px #818075,
+      0 0 40px #95917a;
+  }
+
+  100% {
+    text-shadow:
+      0 0 12px #2b2a27,
+      0 0 24px #3a382f,
+      0 0 36px #42413d,
+      0 0 48px rgba(149, 145, 122, 0.8);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.3rem;
+    margin-bottom: 20px;
+  }
+
+  .content-box {
+    padding: 30px 20px;
+    max-width: 90%;
+  }
+
+  .content-box h2 {
+    font-size: 1.6rem;
+  }
+
+  .content-box p {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+}

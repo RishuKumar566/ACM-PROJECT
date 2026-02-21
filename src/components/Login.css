@@ -1,0 +1,109 @@
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1a1a2e, #000000);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.login-form {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+  backdrop-filter: blur(10px);
+  width: 100%;
+  max-width: 400px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-form input {
+  padding: 12px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 16px;
+}
+
+.login-form input::placeholder {
+  color: #cccccc;
+}
+
+/* Password toggle */
+.password-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-field input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.login-form button {
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #00adb5;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-form button:hover {
+  background-color: #007c80;
+}
+
+.signup-redirect {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #ddd;
+}
+
+.signup-redirect a {
+  color: #00adb5;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 5px;
+  transition: color 0.3s ease;
+}
+
+.signup-redirect a:hover {
+  color: #f0db4f;
+}
+
+
+/* Responsive */
+@media screen and (max-width: 480px) {
+  .login-form {
+    padding: 20px;
+  }
+
+  .login-form input,
+  .login-form button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

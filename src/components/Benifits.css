@@ -1,0 +1,86 @@
+/* === Benefits Section Container === */
+#benefits {
+  background: linear-gradient(135deg, #1a1a2e, #000000);
+  padding: 80px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+/* === Section Title === */
+#benefits h1 {
+  font-size: 3em;
+  margin-bottom: 40px;
+  text-decoration: underline;
+  color: #00ffff;
+}
+
+/* === Grid Layout === */
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .benefit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #benefits h1 {
+    font-size: 2em;
+    text-align: center;
+  }
+}
+
+/* === Individual Benefit Box === */
+.benefit-box {
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  box-shadow:
+    0 0 20px rgba(0, 255, 255, 0.1),
+    inset 0 0 10px rgba(0, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: all 0.4s ease;
+  animation: slideUp 0.8s ease forwards;
+}
+
+.benefit-box:hover {
+  transform: scale(1.02);
+  box-shadow:
+    0 0 25px rgba(0, 255, 255, 0.5),
+    0 0 45px rgba(0, 255, 255, 0.2),
+    inset 0 0 10px rgba(0, 255, 255, 0.2);
+}
+
+.benefit-box h2 {
+  color: #00ffff;
+  font-size: 2em;
+  margin-bottom: 15px;
+}
+
+.benefit-box p {
+  color: #eee;
+  font-size: 1.1em;
+  line-height: 1.7;
+}
+
+/* Slide Up Animation */
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

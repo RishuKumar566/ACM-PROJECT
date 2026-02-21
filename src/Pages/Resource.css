@@ -1,0 +1,89 @@
+/* Container */
+.resource-wrapper {
+  background: linear-gradient(134deg, rgb(44, 44, 79), black);
+  padding: 20px 20px;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+#contact{
+    margin-top: auto;
+}
+/* Main Heading */
+.main-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.main-heading h2 {
+  font-size: 2rem;
+  color: cyan;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Layout: Left text + right cards */
+.two-column-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* Left text box */
+.left-text-box {
+  flex: 0 0 auto;
+  max-width: 320px;
+  padding: 25px 20px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.1);
+  font-size: 1rem;
+  color: #d8c4f2;
+  line-height: 1.5;
+  white-space: normal;
+}
+
+/* Card container */
+.right-card-box {
+  flex: 1 1 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+/* Responsive */
+@media screen and (max-width: 1024px) {
+  .two-column-box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .main-heading h2 {
+    font-size: 1.6rem;
+  }
+
+  .left-text-box {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .right-card-box {
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .main-heading h2 {
+    font-size: 1.3rem;
+  }
+
+  .left-text-box {
+    font-size: 0.95rem;
+    padding: 20px;
+  }
+}

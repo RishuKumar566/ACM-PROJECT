@@ -1,0 +1,85 @@
+/* Overall background matches your body gradient */
+/* body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(134deg, rgb(44, 44, 79), black);
+  color: white;
+} */
+
+/* Container */
+.eventMain {
+  padding: 2rem;
+  width: 100vw;
+}
+
+.eventMain h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #fff;
+}
+
+/* Card */
+.eventCard {
+  position: relative; /* <-- Add this */
+  width: 300px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column; /* Change to column for better stacking */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+}
+
+.eventCard:hover {
+  transform: scale(1.02);
+}
+.eventCard:hover {
+  transform: scale(1.02);
+}
+
+/* Event content */
+.eventContent {
+  flex-grow: 1;
+}
+
+.eventName {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 0 0 0.5rem 0;
+}
+
+.eventDescription {
+  color: #ccc;
+  margin: 0 0 0.5rem 0;
+}
+
+.eventLink {
+  color: #79b8ff;
+  text-decoration: none;
+}
+
+.eventLink:hover {
+  text-decoration: underline;
+}
+
+/* Delete button */
+.deleteButton {
+  position: absolute;     /* <-- Add this */
+  top: 10px;              /* Distance from top */
+  right: 10px;            /* Distance from right */
+  background: transparent;
+  color: #ff6b6b;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.deleteButton:hover {
+  color: #ff3b3b;
+}

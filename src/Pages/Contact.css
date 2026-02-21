@@ -1,0 +1,229 @@
+/* === Section === */
+.contact {
+  background: linear-gradient(134deg, #2c2c4f, #000);
+  width: 100%;
+  min-height: 100vh;
+  color: white;
+  text-align: center;
+  padding: 100px 30px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  animation: fadeIn 1s ease-in;
+  box-sizing: border-box;
+}
+
+.contact h2 {
+  font-size: 40px;
+  margin-bottom: 50px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+/* === Contact Cards === */
+.contactmain {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.contact-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  width: 280px;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: 0.4s ease;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 20px rgba(0, 255, 255, 0.05);
+  cursor: pointer;
+}
+
+.contact-card:hover {
+  transform: translateY(-8px) scale(1.04);
+  border-color: #00bcd4;
+  box-shadow: 0 0 20px rgba(0, 188, 212, 0.25);
+}
+
+.contact-card i {
+  font-size: 48px;
+  color: #00bcd4;
+  margin-bottom: 16px;
+}
+
+.contact-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.contact-card p {
+  font-size: 15px;
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+.contact-card a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-card a:hover {
+  color: #00bcd4;
+}
+
+/* === Extra Contact Info === */
+.contact-extra {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 0 10px rgba(0, 188, 212, 0.1);
+}
+
+.contact-extra h3 {
+  margin-bottom: 15px;
+  font-size: 22px;
+  color: #00bcd4;
+}
+
+.contact-person p {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+.contact-person a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.contact-person a:hover {
+  color: #00bcd4;
+}
+
+/* === Responsive Design === */
+@media (max-width: 768px) {
+  .contact h2 {
+    font-size: 32px;
+  }
+
+  .contact-card {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .contact-extra {
+    width: 90%;
+    padding: 20px 15px;
+  }
+}
+
+/* === Animation (Optional) === */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+
+.contact-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.bubbles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0; /* Behind the contact content */
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bubbles li {
+  position: absolute;
+  display: block;
+  list-style: none;
+  width: 20px;
+  height: 20px;
+  background: rgba(0, 188, 212, 0.2);
+  bottom: -150px;
+  animation: rise 8s infinite ease-in; /* Reduced from 20s to 8s */
+  border-radius: 50%;
+}
+
+
+
+.bubbles li:nth-child(1)  { left: 5%;  width: 12px; height: 12px; animation-delay: 0s; animation-duration: 6s; }
+.bubbles li:nth-child(2)  { left: 10%; width: 24px; height: 24px; animation-delay: 2s; animation-duration: 7s; }
+.bubbles li:nth-child(3)  { left: 15%; width: 18px; height: 18px; animation-delay: 1s; animation-duration: 5s; }
+.bubbles li:nth-child(4)  { left: 20%; width: 22px; height: 22px; animation-delay: 3s; animation-duration: 6s; }
+.bubbles li:nth-child(5)  { left: 25%; width: 30px; height: 30px; animation-delay: 2s; animation-duration: 8s; }
+.bubbles li:nth-child(6)  { left: 30%; width: 14px; height: 14px; animation-delay: 1s; animation-duration: 5s; }
+.bubbles li:nth-child(7)  { left: 35%; width: 26px; height: 26px; animation-delay: 4s; animation-duration: 6s; }
+.bubbles li:nth-child(8)  { left: 40%; width: 20px; height: 20px; animation-delay: 2s; animation-duration: 7s; }
+.bubbles li:nth-child(9)  { left: 45%; width: 16px; height: 16px; animation-delay: 0s; animation-duration: 5s; }
+.bubbles li:nth-child(10) { left: 50%; width: 28px; height: 28px; animation-delay: 1s; animation-duration: 6s; }
+/* Repeat up to nth-child(30) with different values */
+
+.bubbles li:nth-child(11) { left: 55%; width: 18px; height: 18px; animation-delay: 3s; animation-duration: 6s; }
+.bubbles li:nth-child(12) { left: 60%; width: 22px; height: 22px; animation-delay: 1s; animation-duration: 7s; }
+.bubbles li:nth-child(13) { left: 65%; width: 20px; height: 20px; animation-delay: 2s; animation-duration: 5s; }
+.bubbles li:nth-child(14) { left: 70%; width: 24px; height: 24px; animation-delay: 0s; animation-duration: 6s; }
+.bubbles li:nth-child(15) { left: 75%; width: 14px; height: 14px; animation-delay: 2s; animation-duration: 7s; }
+.bubbles li:nth-child(16) { left: 80%; width: 30px; height: 30px; animation-delay: 1s; animation-duration: 6s; }
+.bubbles li:nth-child(17) { left: 85%; width: 16px; height: 16px; animation-delay: 3s; animation-duration: 5s; }
+.bubbles li:nth-child(18) { left: 90%; width: 26px; height: 26px; animation-delay: 2s; animation-duration: 8s; }
+.bubbles li:nth-child(19) { left: 95%; width: 22px; height: 22px; animation-delay: 0s; animation-duration: 7s; }
+.bubbles li:nth-child(20) { left: 98%; width: 18px; height: 18px; animation-delay: 1s; animation-duration: 6s; }
+
+/* Extra random ones */
+.bubbles li:nth-child(21) { left: 8%;  width: 20px; height: 20px; animation-delay: 1s; animation-duration: 5s; }
+.bubbles li:nth-child(22) { left: 18%; width: 25px; height: 25px; animation-delay: 2s; animation-duration: 7s; }
+.bubbles li:nth-child(23) { left: 28%; width: 19px; height: 19px; animation-delay: 3s; animation-duration: 6s; }
+.bubbles li:nth-child(24) { left: 38%; width: 21px; height: 21px; animation-delay: 0s; animation-duration: 8s; }
+.bubbles li:nth-child(25) { left: 48%; width: 23px; height: 23px; animation-delay: 1s; animation-duration: 6s; }
+.bubbles li:nth-child(26) { left: 58%; width: 17px; height: 17px; animation-delay: 3s; animation-duration: 5s; }
+.bubbles li:nth-child(27) { left: 68%; width: 29px; height: 29px; animation-delay: 2s; animation-duration: 7s; }
+.bubbles li:nth-child(28) { left: 78%; width: 15px; height: 15px; animation-delay: 0s; animation-duration: 6s; }
+.bubbles li:nth-child(29) { left: 88%; width: 24px; height: 24px; animation-delay: 1s; animation-duration: 5s; }
+.bubbles li:nth-child(30) { left: 93%; width: 19px; height: 19px; animation-delay: 2s; animation-duration: 6s; }
+
+
+@keyframes rise {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-800px) scale(1.5);
+    opacity: 0;
+  }
+}
+
